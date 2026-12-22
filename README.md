@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hola, soy Leo 👋
 
-<!--
-**leouui/leouui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería de Sistemas en la UNFV (Lima, Perú). Me interesa crear productos y automatizaciones que resuelvan problemas reales.
 
-Here are some ideas to get you started:
+## Proyectos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Reservas UNFV](https://www.reservas-unfv.com/)** · código privado
+Reserva de almuerzos universitarios con más de 940 usuarios registrados. Cerca del 90 % de los pagos se aprueba automáticamente.
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Vercel`
+
+**[StudyAI](https://github.com/leouui/studyai)** · 3.er puesto en una hackathon (2026)
+Plataforma de aprendizaje adaptativo con IA. En un equipo de dos, hice el backend y la integración con Gemini.
+`Next.js` `Supabase` `Gemini`
+
+## Cómo trabajo
+Desarrollo con apoyo de IA y pruebo lo que construyo con casos reales.
